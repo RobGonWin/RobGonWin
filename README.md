@@ -263,6 +263,6 @@ Family history motivates these questions; it does not establish inherited protec
 
 <!--PROFILE_UPDATE:start-->
 <p align="center">
-  <sub>Last auto-updated: Nov 29, 2026 · 4:20 PM EST / 21:20 UTC · Next scheduled update: Nov 30, 2026 · 8:23 AM EST / 13:23 UTC</sub>
+  <sub>Last auto-updated: Nov 30, 2026 · 10:55 PM EST / 03:55 UTC · Next scheduled update: Dec 1, 2026 · 8:23 AM EST / 13:23 UTC</sub>
 </p>
 <!--PROFILE_UPDATE:end-->

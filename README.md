@@ -258,11 +258,10 @@ Family history motivates these questions; it does not establish inherited protec
 - Starred [google-deepmind/science-skills](https://github.com/google-deepmind/science-skills)
 - Pushed 1 commit to [RobGonWin/RobGonWin](https://github.com/RobGonWin/RobGonWin)
 - Pushed 1 commit to [RobGonWin/RobGonWin](https://github.com/RobGonWin/RobGonWin)
-- Pushed 1 commit to [RobGonWin/ancestrydna-longevity-imputator](https://github.com/RobGonWin/ancestrydna-longevity-imputator)
 <!--RECENT_ACTIVITY:end-->
 
 <!--PROFILE_UPDATE:start-->
 <p align="center">
-  <sub>Last auto-updated: Dec 16, 2026 · 1:37 AM EST / 06:37 UTC · Next scheduled update: Dec 16, 2026 · 8:23 AM EST / 13:23 UTC</sub>
+  <sub>Last auto-updated: Dec 16, 2026 · 4:48 PM EST / 21:48 UTC · Next scheduled update: Dec 17, 2026 · 8:23 AM EST / 13:23 UTC</sub>
 </p>
 <!--PROFILE_UPDATE:end-->

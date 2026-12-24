@@ -255,11 +255,10 @@ Family history motivates these questions; it does not establish inherited protec
 
 <!--RECENT_ACTIVITY:start-->
 - Starred [Intelfy-Co/virality-skills](https://github.com/Intelfy-Co/virality-skills)
-- Starred [google-deepmind/science-skills](https://github.com/google-deepmind/science-skills)
 <!--RECENT_ACTIVITY:end-->
 
 <!--PROFILE_UPDATE:start-->
 <p align="center">
-  <sub>Last auto-updated: Dec 23, 2026 · 2:37 PM EST / 19:37 UTC · Next scheduled update: Dec 24, 2026 · 8:23 AM EST / 13:23 UTC</sub>
+  <sub>Last auto-updated: Dec 24, 2026 · 2:33 PM EST / 19:33 UTC · Next scheduled update: Dec 25, 2026 · 8:23 AM EST / 13:23 UTC</sub>
 </p>
 <!--PROFILE_UPDATE:end-->
